@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "f11b7d22f6ba9333fb7dc9c19fc3b73c" #This is the API key 
+API_KEY = "The API key is hidden due to security reasons" 
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 city = input("Enter city name: ")
@@ -23,4 +23,5 @@ if data["cod"] == 200:
     print(f"Condition: {description.capitalize()}")
 else:
     print("City not found. Please check the name and try again.")
+
 
